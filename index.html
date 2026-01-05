@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Mateusz R_Podróże</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+        }
+
+        /* SEKCJA POWITALNA */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #2196f3, #9c27b0, #ff9800);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .hero span {
+            color: #ffeb3b;
+        }
+
+        /* SEKCJA O MNIE */
+        .about {
+            padding: 60px 20px;
+            background-color: white;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .about h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #2196f3;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .about .sub a {
+            color: #e91e63;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* SEKCJA VIDEO */
+        .video {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: #e3f2fd;
+        }
+
+        .video h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .video iframe {
+            width: 90%;
+            max-width: 700px;
+            height: 400px;
+            border-radius: 15px;
+        }
+
+        /* STOPKA */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SEKCJA POWITALNA -->
+    <section class="hero">
+        <h1>Witamy na stronie<br><span>MATEUSZ R_PODRÓŻE</span></h1>
+    </section>
+
+    <!-- SEKCJA O MNIE -->
+    <section class="about">
+        <h2>O mnie</h2>
+        <p>
+            Z tej strony Mateusz – to kanał podróżniczy.<br><br>
+            Dlaczego podróżniczy? Bo bardzo uwielbiam podróżować i dzielić się
+            moimi przygodami. Podróże po małych miasteczkach oraz po dużych –
+            w zależności, jaki mi się trafi od danej podróży w dniach codziennych.<br><br>
+            Pasją dla mnie są podróże po świecie – uwielbiam podróżować
+            i podzielać się tym z innymi. Najbardziej uwielbiam 🚂 pociągi 🚂.<br><br>
+            Przy okazji pochodzę z Legnicy.<br><br>
+            Poza podróżami lubię również uczyć się języków obcych,
+            najbardziej język angielski. Uczę się go już dużo lat
+            i chodzę na zajęcia dodatkowe online – NIE Z PRZYMUSU!!!
+            Tylko dlatego, że chcę i mam do tego pasję.
+        </p>
+
+        <p class="sub">
+            Subskrybuj proszę mój kanał:<br>
+            <a href="https://www.youtube.com/@MateuszR_Podroze" target="_blank">
+                Mateusz R_Podróże
+            </a>
+        </p>
+    </section>
+
+    <!-- SEKCJA FILM -->
+    <section class="video">
+        <h2>Ostatnio dodany film</h2>
+        <iframe 
+            src="https://www.youtube.com/embed/queMfF_pYTU"
+            title="Ostatni film"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <footer>
+        <p>© 2026 Mateusz R_Podróże</p>
+    </footer>
+
+</body>
+</html>
